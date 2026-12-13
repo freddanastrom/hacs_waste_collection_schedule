@@ -21325,6 +21325,45 @@
         },
         "data_description": {}
       },
+      "args_edpfuture_login_se": {
+        "title": "Configure Source",
+        "description": "Configure your service provider. {howto}More details: {docs_url}.",
+        "data": {
+          "calendar_title": "Calendar Title",
+          "building_id": "Building ID",
+          "customer_id": "Customer number",
+          "personal_id": "Personal identity number",
+          "service_provider": "Service provider",
+          "url": "Portal URL"
+        },
+        "data_description": {
+          "calendar_title": "A more readable, or user-friendly, name for the waste calendar. If nothing is provided, the name returned by the source will be used.",
+          "building_id": "Only needed if the account has more than one building (anläggning)",
+          "customer_id": "Customer number (kundnummer), found on your invoice",
+          "personal_id": "Personal identity number (personnummer), 12 digits YYYYMMDDXXXX",
+          "service_provider": "Preconfigured municipality, e.g. nykoping",
+          "url": "Base URL of the EDP Future portal, used instead of service_provider"
+        }
+      },
+      "reconfigure_edpfuture_login_se": {
+        "title": "Reconfigure Source",
+        "description": "Configure your service provider. {howto}More details: {docs_url}.",
+        "data": {
+          "calendar_title": "Calendar Title",
+          "building_id": "Building ID",
+          "customer_id": "Customer number",
+          "personal_id": "Personal identity number",
+          "service_provider": "Service provider",
+          "url": "Portal URL"
+        },
+        "data_description": {
+          "building_id": "Only needed if the account has more than one building (anläggning)",
+          "customer_id": "Customer number (kundnummer), found on your invoice",
+          "personal_id": "Personal identity number (personnummer), 12 digits YYYYMMDDXXXX",
+          "service_provider": "Preconfigured municipality, e.g. nykoping",
+          "url": "Base URL of the EDP Future portal, used instead of service_provider"
+        }
+      },
       "args_roslagsvatten_se": {
         "title": "Configure Source",
         "description": "Configure your service provider. {howto}More details: {docs_url}.",

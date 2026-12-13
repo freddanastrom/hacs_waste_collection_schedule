@@ -20270,6 +20270,34 @@
         },
         "data_description": {}
       },
+      "args_edpfuture_login_se": {
+        "title": "Configurazione Sorgente",
+        "description": "Compila i campi per ottenere le informazioni sul tuo servizio di raccolta. {howto}Maggiori informazioni: {docs_url}.",
+        "data": {
+          "calendar_title": "Nome Calendario",
+          "building_id": "Building Id",
+          "customer_id": "Customer Id",
+          "personal_id": "Personal Id",
+          "service_provider": "Fornitore di Servizi",
+          "url": "Url"
+        },
+        "data_description": {
+          "calendar_title": "Puoi cambiare il nome del calendario della raccolta dei rifiuti, altrimenti di default verra' utilizzato il nome del tuo fornitore di servizi."
+        }
+      },
+      "reconfigure_edpfuture_login_se": {
+        "title": "Riconfigurazione Sorgente",
+        "description": "Compila i campi per ottenere le informazioni sul tuo servizio di raccolta. {howto}Per maggiori informazioni: {docs_url}.",
+        "data": {
+          "calendar_title": "Nome Calendario",
+          "building_id": "Building Id",
+          "customer_id": "Customer Id",
+          "personal_id": "Personal Id",
+          "service_provider": "Fornitore di Servizi",
+          "url": "Url"
+        },
+        "data_description": {}
+      },
       "args_roslagsvatten_se": {
         "title": "Configurazione Sorgente",
         "description": "Compila i campi per ottenere le informazioni sul tuo servizio di raccolta. {howto}Maggiori informazioni: {docs_url}.",

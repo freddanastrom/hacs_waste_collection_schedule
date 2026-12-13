@@ -3303,6 +3303,7 @@ If you already have enough information for your municipality/region, you are ver
 - [Borås Energi och Miljö](/doc/source/edpevent_se.md) / borasem.se
 - [Bräcke](/doc/source/vattenmiljoresurs_se.md) / vattenmiljoresurs.se/bracke/avfall-och-atervinning/avfallshamtning/nar-kommer-sopbilen
 - [Danderyds kommun](/doc/source/edpevent_se.md) / danderyd.se
+- [EDP Future e-services (login)](/doc/source/edpfuture_login_se.md) / edpevent.se
 - [EDPEvent - Multi Source](/doc/source/edpevent_se.md) / edpevent.se
 - [Ekerö](/doc/source/roslagsvatten_se.md) / roslagsvatten.se
 - [Falu Energi & Vatten (FEV)](/doc/source/fev_se.md) / fev.se
@@ -3335,6 +3336,7 @@ If you already have enough information for your municipality/region, you are ver
 - [NSR - Nordvästra Skånes Renhållnings AB](/doc/source/nsr_se.md) / nsr.se
 - [NSR Tömningskalender](/doc/source/nsr_se.md) / nsr.se/privat/allt-om-din-sophamtning/nar-toms-mitt-karl/tomningskalender
 - [NVOA - Nacka Vatten och Avfall](/doc/source/edpevent_se.md) / nacka.se/nackavattenavfall/avfall/sophamtning/tomningsdag
+- [Nyköpings kommun](/doc/source/edpfuture_login_se.md) / nykoping.se
 - [Nårab - Norra Åsbo Renhållnings AB](/doc/source/narab_se.md) / narab.se
 - [Orust kommun](/doc/source/edpevent_se.md) / orust.se
 - [Partille kommun](/doc/source/partille_se.md) / vatjanst.partille.se

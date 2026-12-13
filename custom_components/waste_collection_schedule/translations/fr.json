@@ -20305,6 +20305,34 @@
         },
         "data_description": {}
       },
+      "args_edpfuture_login_se": {
+        "title": "Configurer la Source",
+        "description": "Configurez votre fournisseur de services. {howto}Plus de détails : {docs_url}.",
+        "data": {
+          "calendar_title": "Titre du Calendrier",
+          "building_id": "Building Id",
+          "customer_id": "Customer Id",
+          "personal_id": "Personal Id",
+          "service_provider": "Fournisseur de services",
+          "url": "URL"
+        },
+        "data_description": {
+          "calendar_title": "Un nom plus lisible ou convivial pour le calendrier des déchets. Si aucun n'est fourni, le nom renvoyé par la source sera utilisé."
+        }
+      },
+      "reconfigure_edpfuture_login_se": {
+        "title": "Reconfigurer la Source",
+        "description": "Configurez votre fournisseur de services. {howto}Plus de détails : {docs_url}.",
+        "data": {
+          "calendar_title": "Titre du Calendrier",
+          "building_id": "Building Id",
+          "customer_id": "Customer Id",
+          "personal_id": "Personal Id",
+          "service_provider": "Fournisseur de services",
+          "url": "URL"
+        },
+        "data_description": {}
+      },
       "args_roslagsvatten_se": {
         "title": "Configurer la Source",
         "description": "Configurez votre fournisseur de services. {howto}Plus de détails : {docs_url}.",

@@ -4569,6 +4569,13 @@
     "howto": {},
     "urls": {}
   },
+  "edpfuture_login_se": {
+    "docs_url": "https://github.com/mampfes/hacs_waste_collection_schedule/blob/master/doc/source/edpfuture_login_se.md",
+    "howto": {
+      "en": "Use the same customer number (kundnummer) and personal identity number (personnummer) as when logging in to the municipality's EDP Future e-services."
+    },
+    "urls": {}
+  },
   "roslagsvatten_se": {
     "docs_url": "https://github.com/mampfes/hacs_waste_collection_schedule/blob/master/doc/source/roslagsvatten_se.md",
     "howto": {},

@@ -21764,6 +21764,12 @@
       "id": "edpevent_se"
     },
     {
+      "title": "EDP Future e-services (login)",
+      "module": "edpfuture_login_se",
+      "default_params": {},
+      "id": "edpfuture_login_se"
+    },
+    {
       "title": "EDPEvent - Multi Source",
       "module": "edpevent_se",
       "default_params": {},
@@ -21978,6 +21984,14 @@
         "service_provider": "nvoa"
       },
       "id": "edpevent_se"
+    },
+    {
+      "title": "Nyk\u00f6pings kommun",
+      "module": "edpfuture_login_se",
+      "default_params": {
+        "service_provider": "nykoping"
+      },
+      "id": "edpfuture_login_se"
     },
     {
       "title": "N\u00e5rab - Norra \u00c5sbo Renh\u00e5llnings AB",
